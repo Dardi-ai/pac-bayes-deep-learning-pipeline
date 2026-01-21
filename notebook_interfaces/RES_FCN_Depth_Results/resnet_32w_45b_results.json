@@ -1,0 +1,17 @@
+{
+    "model_type": "resnet",
+    "pca_components": null,
+    "fcn_layers": null,
+    "lenet_channels": null,
+    "lenet_kernel_size": null,
+    "lenet_fc_layers": null,
+    "resnet_width": 32,
+    "resnet_num_blocks": 45,
+    "sgd_train_error": 0.00018334388732910156,
+    "sgd_test_error": 0.02890002727508545,
+    "snn_train_error": 0.04165983200073242,
+    "snn_test_error": 0.0504797101020813,
+    "pac_bayes_bound": 0.17102564871311188,
+    "kl_divergence": 4654.22021484375,
+    "num_params": 125953
+}

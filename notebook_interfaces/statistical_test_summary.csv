@@ -1,0 +1,4 @@
+Metric,Comparison,T-statistic,P-value
+PAC-Bayes Bound,Deeper vs. Shallower,-0.3494665516543315,0.7347767757765236
+SNN Test Error,Deeper vs. Shallower,-3.257712897662131,0.009874786206920599
+KL Divergence,Deeper vs. Shallower,-0.09684694681770993,0.9249703095517525

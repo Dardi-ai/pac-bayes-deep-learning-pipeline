@@ -1,0 +1,2 @@
+model_type,pca_components,fcn_layers,lenet_channels,lenet_kernel_size,lenet_fc_layers,resnet_width,resnet_num_blocks,sgd_train_error,sgd_test_error,snn_train_error,snn_test_error,pac_bayes_bound,kl_divergence,num_params
+fcn,,"[600, 600, 600]",,,,,,0.0,0.013199985027313232,0.021120131015777588,0.027819454669952393,0.22419369220733643,10450.033203125,1192801

@@ -1,0 +1,19 @@
+{
+    "model_type": "fcn",
+    "pca_components": null,
+    "fcn_layers": [
+        1200,
+        1200,
+        1200
+    ],
+    "lenet_channels": null,
+    "lenet_kernel_size": null,
+    "lenet_fc_layers": null,
+    "sgd_train_error": 0.0,
+    "sgd_test_error": 0.017499983310699463,
+    "snn_train_error": 0.020670754032475647,
+    "snn_test_error": 0.027475595474243164,
+    "pac_bayes_bound": 0.27919797723114576,
+    "kl_divergence": 14549.650390625,
+    "num_params": 3825601
+}

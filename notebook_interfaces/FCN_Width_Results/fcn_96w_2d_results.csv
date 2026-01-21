@@ -1,0 +1,2 @@
+model_type,pca_components,fcn_layers,sgd_train_error,sgd_test_error,snn_train_error,snn_test_error,pac_bayes_bound,kl_divergence,num_params
+fcn,,"[96, 96]",0.0,0.02039998769760132,0.0240202139019966,0.029539287090301514,0.1432517101239685,4888.8857421875,84769

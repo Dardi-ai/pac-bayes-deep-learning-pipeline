@@ -1,0 +1,14 @@
+{
+    "model_type": "fcn",
+    "pca_components": null,
+    "fcn_layers": [
+        96
+    ],
+    "sgd_train_error": 0.0024333596229553223,
+    "sgd_test_error": 0.01840001344680786,
+    "snn_train_error": 0.024578012164433782,
+    "snn_test_error": 0.030483901500701904,
+    "pac_bayes_bound": 0.13520693319268717,
+    "kl_divergence": 4369.96484375,
+    "num_params": 75457
+}
