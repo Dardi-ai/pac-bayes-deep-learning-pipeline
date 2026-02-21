@@ -1,6 +1,6 @@
 # Analysis of PAC-Bayesian Generalization Bounds in Deep Learning
 
-**Master's Thesis Project | TU Chemnitz**
+**Master's Thesis Project**
 *Author: Dardi Shehu*
 *Supervisor: Prof. Dr. Imma Valentina Curato*
 
